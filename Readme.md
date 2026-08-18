@@ -21,6 +21,7 @@ NumPy — Numerical computations
 Plotly — Interactive data visualization
 Scikit-learn — Machine learning algorithms and evaluation
 Machine Learning Models
+tensorflow
 
 The following classification algorithms were implemented:
 
@@ -28,6 +29,7 @@ Logistic Regression
 Decision Tree Classifier
 Extra Trees Classifier
 Random Forest Classifier
+Artificial NeURAL Network
 
 
 The models were evaluated based on their classification accuracy.
@@ -37,6 +39,8 @@ Rank	Model	Accuracy
 2	Random Forest Classifier	82.00%
 3	Decision Tree Classifier	77.00%
 4	Logistic Regression	74.00%
+5.   Artificial NN(32 epochs+ 0.2 val split)------------->    75.31%
+6.   Artificial NN(50 epochs + 0.25 val split)------------> 74.87%
 Accuracy Comparison
 
 The Extra Trees Classifier achieved the highest accuracy of 82.87%, slightly outperforming the Random Forest Classifier at 82.00%.
